@@ -33,6 +33,17 @@ Rapor `stderr`'e yazılır: `medya= eşleşen= düzenlenmiş= GPS= medyasız= ta
 | 2 | Kullanım hatası / geçersiz dizin |
 | 3 | Tarihi belirlenemeyen dosya var (`Tarih eksik`) |
 
+## İndirme
+
+Derlenmiş statik ikili: [Releases](../../releases) sayfasındaki `hazirla-linux-x86_64`.
+
+```bash
+chmod +x hazirla-linux-x86_64
+./hazirla-linux-x86_64 --kontrol "/yol/Google Fotoğraflar"
+```
+
+Gereksinim: x86-64 Linux çekirdeği (`fallocate`, `renameat2`, `/proc/self/fd`) ve AVX2 destekli işlemci (Haswell ve sonrası). macOS/Windows için ikili yoktur; araç Linux'a özgü sistem çağrıları kullanır.
+
 ## Derleme
 
 ```bash
