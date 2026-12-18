@@ -64,6 +64,9 @@ Gereksinimler: Linux (`fallocate`, `renameat2`, `/proc/self/fd`), x86-64 + AVX2,
 
 - [ ] uçtan uca tamamlanma süresi ultra düşük sürelere düşürülecek, çalışma hızı ultra hızlı hızlara çıkarılacak.
 - [ ] Hedef,1tb klasörde (olabildiğince sınırları zorlayan fazla sayıda dosya) <=30sn uçtan uca tamamlanma süresi elde etmek.
+- [ ] Linux aarch64 ikilisi (AVX2 karşılaştırma bloğu NEON'a çevrilecek).
+- [ ] macOS ikilisi (`fallocate` yerine `fcntl`, `renameat2` yerine `renamex_np`).
+- [ ] Windows portu.
 
 ## Mevcut durum
 
