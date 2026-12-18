@@ -70,7 +70,7 @@ Gereksinimler: Linux (`fallocate`, `renameat2`, `/proc/self/fd`), x86-64 + AVX2,
 
 ## Mevcut durum
 
-Ölçümler Ryzen 5 3600 - Gen3 DRAM'li NVMe SSD - btrfs dosya sistemi - performans güç tüketimi ayarlı ortamda ölçülmüştür.
+Ölçümler Ryzen 5 3600 - Gen3 DRAM'li NVMe SSD - btrfs dosya sistemi - Linux 6.12.69-2-cachyos-lts-lto (CachyOS, LTO, clang 21.1.6) çekirdeği - performans güç tüketimi ayarlı ortamda ölçülmüştür.
 
 - 1.3 MB bellek tüketimi.
 - 50 GB klasörde (5000 küsür dosya) 25 sn sürdü komutun uçtan uca tamamlanması.
